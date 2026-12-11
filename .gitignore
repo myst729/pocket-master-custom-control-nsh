@@ -1,0 +1,24 @@
+# ---- Rust / Cargo -----------------------------------------------------------
+# 编译产物（含 target/release 下的 nsh-app-pocket-master-custom-control.exe）
+target/
+# rustfmt 备份与 Windows/MSVC 调试符号
+*.rs.bk
+*.pdb
+
+# ---- NSH --------------------------------------------------------------------
+# CLI 生成的类型定义、tsconfig，以及 .nsh/out/ 下的 bundle 产物
+.nsh/
+
+# ---- 运行时 / 本地文件 ------------------------------------------------------
+*.log
+.env
+.env.local
+*.tmp
+*.bak
+
+# ---- 编辑器 / 操作系统 ------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
